@@ -1,0 +1,3 @@
+{"pair_id": "p0000", "speaker": "1995", "sisdr_voice": 42.64233823622792, "secondary_energy_fraction": 3.0098777632592267e-05, "main_output": 0, "inference_s": 1.1047396000067238, "output_input_rms_ratio": 23446.39869392302, "key": "p0000"}
+{"pair_id": "p0001", "speaker": "7176", "sisdr_voice": 9.473176431644465, "secondary_energy_fraction": 0.1295646852746455, "main_output": 1, "inference_s": 1.278267900008359, "output_input_rms_ratio": 20214.188680775093, "key": "p0001"}
+{"pair_id": "p0002", "speaker": "908", "sisdr_voice": 31.375166958022717, "secondary_energy_fraction": 0.000613537203006183, "main_output": 0, "inference_s": 1.0362008999945829, "output_input_rms_ratio": 23725.9343993933, "key": "p0002"}

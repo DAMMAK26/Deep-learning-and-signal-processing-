@@ -1,0 +1,3 @@
+source,corpus,duree_train_h,duree_validation_h,segment_s,batch,epochs_max,optimiseur,GPU_entrainement,duree_entrainement_h
+Papier original (2019),WSJ0-2mix / WSJ0-3mix,30.0,10.0,,,,Non reproduit ici,Non établi par ces sources,Non publiée/vérifiée ici
+Checkpoint Asteroid Libri2Mix,"Libri2Mix train-360 (min, sep_clean)",,,3.0,24.0,200.0,Adam (lr=0.001),Non documenté sur la fiche,Non documentée sur la fiche

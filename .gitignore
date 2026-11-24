@@ -1,0 +1,19 @@
+# Données et poids téléchargés (volumineux, régénérables) — seuls les README sont suivis
+data/*
+!data/README.txt
+models/*
+!models/README.txt
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
+
+# Environnements et éditeurs
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

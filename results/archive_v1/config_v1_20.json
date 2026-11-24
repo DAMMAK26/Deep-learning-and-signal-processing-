@@ -1,0 +1,21 @@
+{
+  "seed": 2026,
+  "sample_rate": 8000,
+  "duration_s": 3.0,
+  "n_pairs": 20,
+  "sir_values": [
+    -5,
+    0,
+    5
+  ],
+  "snr_db": 5.0,
+  "noise_classes": [
+    "train",
+    "chirping_birds"
+  ],
+  "nmf_components": 8,
+  "nmf_train_iterations": 55,
+  "nmf_infer_iterations": 70,
+  "model_id": "JorisCos/ConvTasNet_Libri2Mix_sepclean_8k",
+  "protocol": "locuteurs distincts test-clean; phrases enrollment distinctes; pas officiel LibriMix"
+}

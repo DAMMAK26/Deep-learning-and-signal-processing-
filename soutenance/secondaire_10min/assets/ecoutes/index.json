@@ -1,0 +1,143 @@
+{
+ "c2_sir-10_melange.wav": {
+  "sir": -10
+ },
+ "c2_sir-10_sortie1.wav": {
+  "sir": -10,
+  "sisdr": 9.54,
+  "sdri": 19.51
+ },
+ "c2_sir-10_sortie2.wav": {
+  "sir": -10,
+  "sisdr": 19.93,
+  "sdri": 9.93
+ },
+ "c2_sir+0_melange.wav": {
+  "sir": 0
+ },
+ "c2_sir+0_sortie1.wav": {
+  "sir": 0,
+  "sisdr": 15.18,
+  "sdri": 15.17
+ },
+ "c2_sir+0_sortie2.wav": {
+  "sir": 0,
+  "sisdr": 15.21,
+  "sdri": 15.2
+ },
+ "c2_sir+10_melange.wav": {
+  "sir": 10
+ },
+ "c2_sir+10_sortie1.wav": {
+  "sir": 10,
+  "sisdr": 20.77,
+  "sdri": 10.77
+ },
+ "c2_sir+10_sortie2.wav": {
+  "sir": 10,
+  "sisdr": 10.51,
+  "sdri": 20.48
+ },
+ "c2_sir+20_melange.wav": {
+  "sir": 20
+ },
+ "c2_sir+20_sortie1.wav": {
+  "sir": 20,
+  "sisdr": 25.68,
+  "sdri": 5.68
+ },
+ "c2_sir+20_sortie2.wav": {
+  "sir": 20,
+  "sisdr": 4.47,
+  "sdri": 24.39
+ },
+ "c3_typique_entree.wav": {
+  "pair": "p0103"
+ },
+ "c3_typique_principale.wav": {
+  "pair": "p0103",
+  "sisdr": 37.03
+ },
+ "c3_typique_secondaire.wav": {
+  "pair": "p0103",
+  "energie": 0.0
+ },
+ "c3_pire_entree.wav": {
+  "pair": "p0463"
+ },
+ "c3_pire_principale.wav": {
+  "pair": "p0463",
+  "sisdr": 3.09
+ },
+ "c3_pire_secondaire.wav": {
+  "pair": "p0463",
+  "energie": 54.2
+ },
+ "c4_a2_t100_entree.wav": {
+  "alpha": 0.2,
+  "tau": 100,
+  "sisdr_entree": 14.66
+ },
+ "c4_a2_t100_principale.wav": {
+  "alpha": 0.2,
+  "tau": 100,
+  "sisdr": 20.53,
+  "gain": 5.87
+ },
+ "c4_a2_t100_secondaire.wav": {
+  "alpha": 0.2,
+  "tau": 100,
+  "energie": 3.2
+ },
+ "c4_a5_t100_entree.wav": {
+  "alpha": 0.5,
+  "tau": 100,
+  "sisdr_entree": 6.7
+ },
+ "c4_a5_t100_principale.wav": {
+  "alpha": 0.5,
+  "tau": 100,
+  "sisdr": 12.92,
+  "gain": 6.21
+ },
+ "c4_a5_t100_secondaire.wav": {
+  "alpha": 0.5,
+  "tau": 100,
+  "energie": 17.6
+ },
+ "c4_a8_t100_entree.wav": {
+  "alpha": 0.8,
+  "tau": 100,
+  "sisdr_entree": 2.63
+ },
+ "c4_a8_t100_principale.wav": {
+  "alpha": 0.8,
+  "tau": 100,
+  "sisdr": 8.14,
+  "gain": 5.52
+ },
+ "c4_a8_t100_secondaire.wav": {
+  "alpha": 0.8,
+  "tau": 100,
+  "energie": 29.2
+ },
+ "c4_a8_t200_entree.wav": {
+  "alpha": 0.8,
+  "tau": 200,
+  "sisdr_entree": 3.86
+ },
+ "c4_a8_t200_principale.wav": {
+  "alpha": 0.8,
+  "tau": 200,
+  "sisdr": 7.41,
+  "gain": 3.55
+ },
+ "c4_a8_t200_secondaire.wav": {
+  "alpha": 0.8,
+  "tau": 200,
+  "energie": 22.6
+ },
+ "c4_voix_seche.wav": {
+  "pair": "p0191"
+ }
+}

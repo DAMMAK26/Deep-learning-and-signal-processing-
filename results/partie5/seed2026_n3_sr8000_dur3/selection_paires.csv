@@ -1,0 +1,4 @@
+pair_id,speaker1,speaker2,voice1,voice2
+p0000,1995,4970,E:\vrai_projet_TS\projet_separation_audio\projet_separation_audio\data\librispeech\LibriSpeech\test-clean\1995\1837\1995-1837-0022.flac,E:\vrai_projet_TS\projet_separation_audio\projet_separation_audio\data\librispeech\LibriSpeech\test-clean\4970\29095\4970-29095-0036.flac
+p0001,7176,1580,E:\vrai_projet_TS\projet_separation_audio\projet_separation_audio\data\librispeech\LibriSpeech\test-clean\7176\92135\7176-92135-0000.flac,E:\vrai_projet_TS\projet_separation_audio\projet_separation_audio\data\librispeech\LibriSpeech\test-clean\1580\141084\1580-141084-0022.flac
+p0002,908,8230,E:\vrai_projet_TS\projet_separation_audio\projet_separation_audio\data\librispeech\LibriSpeech\test-clean\908\157963\908-157963-0026.flac,E:\vrai_projet_TS\projet_separation_audio\projet_separation_audio\data\librispeech\LibriSpeech\test-clean\8230\279154\8230-279154-0036.flac
