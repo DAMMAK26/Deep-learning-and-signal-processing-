@@ -19,7 +19,7 @@ ipykernel>=6,<8
 pesq        # métrique perceptive (partie 3)
 psutil      # mémoire RSS (partie 7)
 
-# Régénération des soutenances (soutenance/*/build_presentation.py)
+# Régénération des soutenances (soutenance/build_presentation.py)
 nbformat>=5.9
 nbconvert>=7.10
 Pillow>=10

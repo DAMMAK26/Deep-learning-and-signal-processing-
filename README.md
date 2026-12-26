@@ -16,19 +16,17 @@
 | Élément | Chemin | Rôle |
 |---|---|---|
 | **Rapport final** | [`rapport_final.ipynb`](rapport_final.ipynb) | **Cœur de l'étude** : problème, données, métriques, architecture, validation, limites, complexité, NMF, conclusion. Résultats et écoutes enregistrés dans les sorties. |
-| **Soutenance principale** | [`soutenance/principale_detaillee/`](soutenance/principale_detaillee/) | Diaporama détaillé : 55 slides, 126 écoutes. Suit la démarche du rapport partie par partie (question → protocole → résultat → interprétation). |
-| **Soutenance secondaire (10 min)** | [`soutenance/secondaire_10min/`](soutenance/secondaire_10min/) | Version condensée pour l'oral : 19 slides chronométrées (≈ 9 min 10 s), notes orales minutées. |
-| Notebook de recherche | [`notebooks/notebook_recherche.ipynb`](notebooks/notebook_recherche.ipynb) | Notebook historique des campagnes ; ses sorties sont conservées. |
+| **Soutenance (10 min)** | [`soutenance/`](soutenance/) | Diaporama de l'oral au style du cours : 12 slides chronométrées (≈ 6 min), références et 12 annexes, notes orales minutées. |
 | Notes d'architecture | [`docs/architecture_conv_tasnet.md`](docs/architecture_conv_tasnet.md) | Explication de Conv-TasNet (encodeur, TCN, masques, PIT). |
 | Figures | [`figures/`](figures/) | Schémas pédagogiques de la partie 4. |
 | Résultats | [`results/`](results/) | CSV, JSONL et PNG des campagnes (C1–C4, L1–L3, complexité, NMF), relus par le rapport. |
 | Données | `scripts/download_data.py` → `data/` | Corpus publics, **non versionnés**. |
 
-Chaque soutenance contient :
-- le diaporama `*.html` (autonome et hors ligne) ;
-- le notebook exécuté `*.ipynb` ;
+Le dossier `soutenance/` contient :
+- le diaporama `presentation_Conv_TasNet.html` (hors ligne, avec `vendor/` pour reveal.js) ;
+- le notebook exécuté `presentation_Conv_TasNet.ipynb` ;
 - les `notes_orales.md` ;
-- les scripts qui la régénèrent.
+- les scripts qui le régénèrent et leurs sources (`assets/`).
 
 ## Résultats clés
 
@@ -64,12 +62,12 @@ Le checkpoint Conv-TasNet et le corpus FLEURS (français) sont téléchargés au
 
 - **Lire l'étude** : ouvrir `rapport_final.ipynb`. Les sorties (figures, tableaux, écoutes) sont enregistrées, donc il n'est pas nécessaire de l'exécuter.
 - **Ré-exécuter le rapport** : depuis la **racine du dépôt**, *Run All*. Les campagnes relisent `results/` et seuls les cas manquants sont recalculés. Une campagne complète prend plusieurs heures sur CPU.
-- **Présenter** : ouvrir `soutenance/<version>/*.html` dans un navigateur. Raccourcis :
+- **Présenter** : ouvrir `soutenance/presentation_Conv_TasNet.html` dans un navigateur. Raccourcis :
   - `←` / `→` : navigation ;
   - `F` : plein écran ;
   - `S` : vue orateur (notes et minuteur) ;
   - `Échap` : vue d'ensemble.
-- **Régénérer une soutenance** : `python soutenance/principale_detaillee/build_presentation.py`, et de même pour `secondaire_10min`.
+- **Régénérer la soutenance** : `python soutenance/build_presentation.py`.
   - Le script relit les sorties du rapport et les CSV, puis vérifie 25 chiffres clés contre le rapport.
   - `extraire_rapport.py` (extraction des écoutes et figures du rapport) et `generer_ecoutes.py` (quelques écoutes ré-inférées et vérifiées contre les CSV) ne sont à relancer que si `assets/` est supprimé.
 
@@ -77,10 +75,7 @@ Le checkpoint Conv-TasNet et le corpus FLEURS (français) sont téléchargés au
 
 ```
 ├── rapport_final.ipynb          ← cœur de l'étude
-├── soutenance/
-│   ├── principale_detaillee/    ← soutenance principale (détaillée)
-│   └── secondaire_10min/        ← soutenance secondaire (10 min)
-├── notebooks/notebook_recherche.ipynb
+├── soutenance/                  ← soutenance (10 min, style du cours)
 ├── docs/architecture_conv_tasnet.md
 ├── figures/   results/   scripts/
 ├── data/      (non versionné)
@@ -89,7 +84,7 @@ Le checkpoint Conv-TasNet et le corpus FLEURS (français) sont téléchargés au
 
 ## Remarques
 - Les mélanges sont construits à partir de LibriSpeech `test-clean`, **pas** à partir du test officiel Libri2Mix. Les scores sont donc un ordre de grandeur et non une reproduction du benchmark publié (14,76 dB).
-- Certains fichiers sont volumineux : diaporamas HTML de 13 à 32 Mo (audio intégré), notebooks de 13 à 30 Mo. Tous restent sous la limite de 100 Mo de GitHub ; [Git LFS](https://git-lfs.com/) est optionnel.
+- Certains fichiers sont volumineux : diaporama HTML d'environ 9 Mo (audio intégré). Tous restent sous la limite de 100 Mo de GitHub ; [Git LFS](https://git-lfs.com/) est optionnel.
 
 ## Références
 - Y. Luo, N. Mesgarani, *Conv-TasNet: Surpassing Ideal Time–Frequency Magnitude Masking for Speech Separation*, IEEE/ACM TASLP, 2019 — [arXiv:1809.07454](https://arxiv.org/abs/1809.07454)

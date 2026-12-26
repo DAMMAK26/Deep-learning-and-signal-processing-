@@ -1,3 +1,0 @@
-pair_id,speaker1,speaker2,voice1,voice2,enroll1,enroll2
-pair_000,1995,4970,data\librispeech\LibriSpeech\test-clean\1995\1837\1995-1837-0022.flac,data\librispeech\LibriSpeech\test-clean\4970\29095\4970-29095-0017.flac,data\librispeech\LibriSpeech\test-clean\1995\1837\1995-1837-0023.flac,data\librispeech\LibriSpeech\test-clean\4970\29095\4970-29095-0031.flac
-pair_001,1580,3570,data\librispeech\LibriSpeech\test-clean\1580\141084\1580-141084-0022.flac,data\librispeech\LibriSpeech\test-clean\3570\5695\3570-5695-0012.flac,data\librispeech\LibriSpeech\test-clean\1580\141084\1580-141084-0025.flac,data\librispeech\LibriSpeech\test-clean\3570\5695\3570-5695-0003.flac
