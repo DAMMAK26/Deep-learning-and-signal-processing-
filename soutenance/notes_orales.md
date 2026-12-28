@@ -18,27 +18,28 @@ Support : `presentation_Conv_TasNet.html` (`S` : vue orateur avec minuteur). ★
 | 10 | Section — Limites | 3 s | 3:02 |
 | 11 | C4 : écho | 25 s | 3:27 |
 | 12 | L1 : bruit | 25 s | 3:52 |
-| 13 | L2 : trois voix | 40 s | 4:32 |
-| 14 | L2.3 : séparation récursive | 35 s | 5:07 |
-| 15 | Section — Coût et bilan | 3 s | 5:10 |
-| 16 | Coût et comparaison | 30 s | 5:40 |
-| 17 | Conclusion | 30 s | 6:10 |
-| 18 | Références | — | — |
-| 19 | Sommaire des annexes | — | — |
-| 20 | Annexe A1 — Test A (invariance au gain) | — | — |
-| 21 | Annexe A2 — Test C (SI-SDR et perception) | — | — |
-| 22 | Annexe A3 — Dilatations et champ réceptif | — | — |
-| 23 | Annexe A4 — Meilleur et pire mélange | — | — |
-| 24 | Annexe A5 — Voix proches en hauteur (F0) | — | — |
-| 25 | Annexe A6 — Voix minoritaire (C2) | — | — |
-| 26 | Annexe A7 — Une voix seule (C3) | — | — |
-| 27 | Annexe A8 — Écho : toutes les conditions (C4) | — | — |
-| 28 | Annexe A9 — Projection pour les 3 β | — | — |
-| 29 | Annexe A10 — Nouvelle langue (L3) | — | — |
-| 30 | Annexe A11 — Complexité détaillée | — | — |
-| 31 | Annexe A12 — NMF détaillée | — | — |
+| 13 | L3 : nouvelle langue | 15 s | 4:07 |
+| 14 | L2 : trois voix | 40 s | 4:47 |
+| 15 | L2.3 : séparation récursive | 35 s | 5:22 |
+| 16 | Section — Coût et bilan | 3 s | 5:25 |
+| 17 | Coût et comparaison | 30 s | 5:55 |
+| 18 | Conclusion | 30 s | 6:25 |
+| 19 | Références | — | — |
+| 20 | Sommaire des annexes | — | — |
+| 21 | Annexe A1 — Test A (invariance au gain) | — | — |
+| 22 | Annexe A2 — Test C (SI-SDR et perception) | — | — |
+| 23 | Annexe A3 — Dilatations et champ réceptif | — | — |
+| 24 | Annexe A4 — Meilleur et pire mélange | — | — |
+| 25 | Annexe A5 — Voix proches en hauteur (F0) | — | — |
+| 26 | Annexe A6 — Voix minoritaire (C2) | — | — |
+| 27 | Annexe A7 — Une voix seule (C3) | — | — |
+| 28 | Annexe A8 — Écho : toutes les conditions (C4) | — | — |
+| 29 | Annexe A9 — Projection pour les 3 β | — | — |
+| 30 | Annexe A10 — Nouvelle langue (L3) | — | — |
+| 31 | Annexe A11 — Complexité détaillée | — | — |
+| 32 | Annexe A12 — NMF détaillée | — | — |
 
-**Total prévu : 6 min 10 s.**
+**Total prévu : 6 min 25 s.**
 
 ## 1. Titre — 10 s (fin à 0:10)
 
@@ -88,79 +89,83 @@ On ajoute une copie retardée de la voix (intensité α). Plus α grandit, plus 
 
 Le modèle débruite un peu (3–6 dB), mieux le train que le bruit blanc. ★ Écouter les deux sorties voix (16,7 contre 6,8 dB). Spectres : le bruit blanc recouvre toute la bande de la voix (hypothèse explicative).
 
-## 13. L2 : trois voix — 40 s (fin à 4:32)
+## 13. L3 : nouvelle langue — 15 s (fin à 4:07)
+
+Même protocole sur des voix françaises (FLEURS) : 14,82 dB en anglais contre 14,60 dB en français, l'écart n'est pas significatif. Hypothèse 'domaine LibriSpeech' : robuste. Seul résultat positif des limites.
+
+## 14. L2 : trois voix — 40 s (fin à 4:47)
 
 Trois voix pour deux sorties, β = volume de la voix 3. Flèches = part de chaque voix vers chaque sortie : la voix 3 semble partagée 50/50, et quand β grandit elle perturbe les autres. En bas, deux cas réels : la voix 3 est soit regroupée avec une autre voix, soit coupée en deux. Transition : et si on re-séparait les sorties ?
 
-## 14. L2.3 : séparation récursive — 35 s (fin à 5:07)
+## 15. L2.3 : séparation récursive — 35 s (fin à 5:22)
 
 Contribution exploratoire. ★ u12 (voix 1 propre), puis voix 3 auto contre oracle. Oracle +4,3 dB en moyenne, +8 dB sur la voix 3 : le verrou est l'identité du locuteur.
 
-## 15. Section — Coût et bilan — 3 s (fin à 5:10)
+## 16. Section — Coût et bilan — 3 s (fin à 5:25)
 
 Transition.
 
-## 16. Coût et comparaison — 30 s (fin à 5:40)
+## 17. Coût et comparaison — 30 s (fin à 5:55)
 
 Gauche : 5 M de paramètres, RTF 0,4 : rapide sur un fichier. Mais en direct, il faut attendre ≈ 0,77 s de futur + le calcul → ≈ 1 s de latence, alors qu'un appel demande < 150 ms et une aide auditive < 20 ms. Droite : sur les mêmes 3 mélanges, la NMF aveugle (spectrogramme = bases × activations) fait −1,1 dB contre +17,6 dB.
 
-## 17. Conclusion — 30 s (fin à 6:10)
+## 18. Conclusion — 30 s (fin à 6:25)
 
 Trois lignes : efficace, spécialiste, léger mais non causal. Puis les hypothèses de la slide Architecture : non robuste quand le nombre de sources change ou que les sources sont corrélées, partiellement robuste au bruit, robuste à une autre langue. Phrase de fin : le bon modèle est celui qui respecte les contraintes de l'application. Merci.
 
-## 18. Références
+## 19. Références
 
 Hors chronomètre.
 
-## 19. Sommaire des annexes
+## 20. Sommaire des annexes
 
 Hors chronomètre : pour retrouver une annexe pendant les questions.
 
-## 20. Annexe A1 — Test A (invariance au gain)
+## 21. Annexe A1 — Test A (invariance au gain)
 
 Pour une question sur le choix de la SI-SDR.
 
-## 21. Annexe A2 — Test C (SI-SDR et perception)
+## 22. Annexe A2 — Test C (SI-SDR et perception)
 
 Pour une question sur les limites de la SI-SDR.
 
-## 22. Annexe A3 — Dilatations et champ réceptif
+## 23. Annexe A3 — Dilatations et champ réceptif
 
 Pour une question sur le séparateur (TCN) ou la causalité.
 
-## 23. Annexe A4 — Meilleur et pire mélange
+## 24. Annexe A4 — Meilleur et pire mélange
 
 Pour une question sur la variabilité.
 
-## 24. Annexe A5 — Voix proches en hauteur (F0)
+## 25. Annexe A5 — Voix proches en hauteur (F0)
 
 Pour une question sur les paires difficiles.
 
-## 25. Annexe A6 — Voix minoritaire (C2)
+## 26. Annexe A6 — Voix minoritaire (C2)
 
 Pour une question sur les voix faibles : gain ≠ qualité.
 
-## 26. Annexe A7 — Une voix seule (C3)
+## 27. Annexe A7 — Une voix seule (C3)
 
 Pour une question sur le comptage des sources.
 
-## 27. Annexe A8 — Écho : toutes les conditions (C4)
+## 28. Annexe A8 — Écho : toutes les conditions (C4)
 
 Pour une question sur le retard de l'écho.
 
-## 28. Annexe A9 — Projection pour les 3 β
+## 29. Annexe A9 — Projection pour les 3 β
 
 Pour une question sur la méthode de projection.
 
-## 29. Annexe A10 — Nouvelle langue (L3)
+## 30. Annexe A10 — Nouvelle langue (L3)
 
 Pour une question sur la langue.
 
-## 30. Annexe A11 — Complexité détaillée
+## 31. Annexe A11 — Complexité détaillée
 
 Pour une question sur le temps de calcul.
 
-## 31. Annexe A12 — NMF détaillée
+## 32. Annexe A12 — NMF détaillée
 
 Pour une question sur la NMF.
 

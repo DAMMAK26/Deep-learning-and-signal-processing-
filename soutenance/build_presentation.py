@@ -268,6 +268,15 @@ body = col(fig_html(fig, height=300), row(colw("46%", grid), colw("50%", text("-
 slide(5, "Bruit : débruitage partiel, meilleur pour le train que pour le bruit blanc", body)
 ''', "Le modèle débruite un peu (3–6 dB), mieux le train que le bruit blanc. ★ Écouter les deux sorties voix (16,7 contre 6,8 dB). Spectres : le bruit blanc recouvre toute la bande de la voix (hypothèse explicative).")
 
+S("L3 : nouvelle langue [15 s]", r'''
+m = L3.groupby("dataset").sdri.mean()
+left = col(img(R / "c122_img0.png", width=600, cap="200 mélanges par corpus, mêmes conditions"))
+right = col(badges([(f"{fr(m['LibriSpeech_EN'])} dB", "anglais"), (f"{fr(m['FLEURS_FR'])} dB", "français")]),
+  text("- Écart <b>−0,22 dB</b>, IC95 [−0,83 ; +0,43] : il contient 0, <b>pas de différence significative</b>",
+       "- La séparation se généralise à une <b>autre langue</b>", size=20))
+slide(5, "Nouvelle langue : la séparation tient en français", two(left, right, "56%", "42%"))
+''', "Même protocole sur des voix françaises (FLEURS) : 14,82 dB en anglais contre 14,60 dB en français, l'écart n'est pas significatif. Hypothèse 'domaine LibriSpeech' : robuste. Seul résultat positif des limites.")
+
 S("L2 : trois voix [40 s]", r'''
 r = L22[L22.reliable]
 fig, axes = plt.subplots(1, 3, figsize=(13.5, 3.4))
